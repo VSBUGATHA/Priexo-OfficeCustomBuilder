@@ -1,0 +1,14 @@
+# Compiled executables & embedded binaries
+*.exe
+*.dll
+*.gz
+*.log
+Resources/
+OfficeIsoSetup/Setup.exe
+
+# Staging / temp outputs
+*.iso
+_OfficeISO_Staging*/
+.vs/
+bin/
+obj/
